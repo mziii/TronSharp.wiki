@@ -1,3 +1,4 @@
+To simply generate a key and a public address follow these:
 ```c#
 using TronSharp;
 
